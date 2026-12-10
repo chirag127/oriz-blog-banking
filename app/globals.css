@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "@chirag127/layout/theme.css";
+@plugin "@tailwindcss/typography";
+/* Kit components ship as built JS; let Tailwind scan them. */
+@source "../node_modules/@chirag127/layout/dist";
+@source "../node_modules/@chirag127/consent/dist";
+@source "../node_modules/@chirag127/ads/dist";
+
+:root {
+  --chart-1: oklch(0.55 0.15 250);
+  --chart-2: oklch(0.6 0.15 150);
+  --chart-3: oklch(0.65 0.17 60);
+  --chart-4: oklch(0.58 0.2 20);
+}
+
+.dark {
+  --chart-1: oklch(0.72 0.13 250);
+  --chart-2: oklch(0.75 0.14 150);
+  --chart-3: oklch(0.8 0.14 70);
+  --chart-4: oklch(0.72 0.17 20);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 1rem;
+  }
+}
+
+/* Article text: shadcn neutral tokens instead of the typography plugin's own grays. */
+.prose {
+  --tw-prose-body: var(--foreground);
+  --tw-prose-headings: var(--foreground);
+  --tw-prose-lead: var(--muted-foreground);
+  --tw-prose-links: var(--foreground);
+  --tw-prose-bold: var(--foreground);
+  --tw-prose-counters: var(--muted-foreground);
+  --tw-prose-bullets: var(--muted-foreground);
+  --tw-prose-hr: var(--border);
+  --tw-prose-quotes: var(--foreground);
+  --tw-prose-quote-borders: var(--border);
+  --tw-prose-captions: var(--muted-foreground);
+  --tw-prose-code: var(--foreground);
+  --tw-prose-pre-code: var(--foreground);
+  --tw-prose-pre-bg: var(--muted);
+  --tw-prose-th-borders: var(--border);
+  --tw-prose-td-borders: var(--border);
+}
+
+.prose :where(h2, h3, h4) {
+  scroll-margin-top: 1rem;
+}
+
+.prose :where(th, td) {
+  vertical-align: top;
+}
+
+[popover] {
+  inset: auto;
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  right: 1rem;
+}
+
+@media (min-width: 640px) {
+  [popover] {
+    left: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+}
