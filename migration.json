@@ -1,0 +1,494 @@
+{
+  "hub": "banking",
+  "generated": "2026-12-11",
+  "counts": {
+    "merged": 49,
+    "migrated": 2,
+    "pending": 20
+  },
+  "items": [
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/banking/banking-basics/01-savings-account-maximising-interest.md",
+      "old_url_guess": "/money-finance/banking/savings-account-maximising-interest/",
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/savings-account-maximising-interest.md",
+      "old_url_guess": null,
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 01-savings-account-maximising-interest.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/banking/banking-basics/02-fixed-deposit-laddering-rates.md",
+      "old_url_guess": "/money-finance/banking/fixed-deposit-laddering-rates/",
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/fixed-deposit-laddering-rates.md",
+      "old_url_guess": null,
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 02-fixed-deposit-laddering-rates.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/banking/banking-basics/03-rd-vs-flexi-rd.md",
+      "old_url_guess": "/money-finance/banking/rd-vs-flexi-rd/",
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/rd-vs-flexi-rd.md",
+      "old_url_guess": null,
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 03-rd-vs-flexi-rd.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/banking/banking-basics/04-deposit-insurance-dicgc-5-lakh.md",
+      "old_url_guess": "/money-finance/banking/deposit-insurance-dicgc-5-lakh/",
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/deposit-insurance-dicgc-5-lakh.md",
+      "old_url_guess": null,
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 04-deposit-insurance-dicgc-5-lakh.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/banking/banking-basics/05-bank-charges-minimum-balance-penalty.md",
+      "old_url_guess": "/money-finance/banking/bank-charges-minimum-balance-penalty/",
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/bank-charges-minimum-balance-penalty.md",
+      "old_url_guess": null,
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 05-bank-charges-minimum-balance-penalty.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/banking/banking-basics/06-upi-autopay-mandates-control.md",
+      "old_url_guess": "/money-finance/banking/upi-autopay-mandates-control/",
+      "new_slug": "upi-autopay-mandates-payment-disputes-india",
+      "status": "migrated"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/upi-autopay-mandates-control.md",
+      "old_url_guess": null,
+      "new_slug": "upi-autopay-mandates-payment-disputes-india",
+      "status": "migrated",
+      "note": "duplicate of oriz-site library 06-upi-autopay-mandates-control.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/loans-credit/credit-and-borrowing/01-credit-card-bill-cycle-math-minimum-due-trap.md",
+      "old_url_guess": "/money-finance/loans-credit/credit-card-bill-cycle-math-minimum-due-trap/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/credit-card-bill-cycle-math-minimum-due-trap.md",
+      "old_url_guess": null,
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 01-credit-card-bill-cycle-math-minimum-due-trap.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/loans-credit/credit-and-borrowing/02-personal-loan-vs-gold-loan-cost.md",
+      "old_url_guess": "/money-finance/loans-credit/personal-loan-vs-gold-loan-cost/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "target: loans/personal-loans or loans/gold-loans"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/personal-loan-vs-gold-loan-cost.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "note": "duplicate of oriz-site library 02-personal-loan-vs-gold-loan-cost.md; target: loans/personal-loans or loans/gold-loans"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/loans-credit/credit-and-borrowing/03-buy-now-pay-later-bnpl-fine-print.md",
+      "old_url_guess": "/money-finance/loans-credit/buy-now-pay-later-bnpl-fine-print/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "target: loans/digital-lending-bnpl"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/buy-now-pay-later-bnpl-fine-print.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "note": "duplicate of oriz-site library 03-buy-now-pay-later-bnpl-fine-print.md; target: loans/digital-lending-bnpl"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/loans-credit/credit-reports/01-cibil-score-mechanics-factors.md",
+      "old_url_guess": "/money-finance/loans-credit/cibil-score-mechanics-factors/",
+      "new_slug": "credit-scores-reports-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/cibil-score-mechanics-factors.md",
+      "old_url_guess": null,
+      "new_slug": "credit-scores-reports-india",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 01-cibil-score-mechanics-factors.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/loans-credit/credit-reports/02-cibil-free-annual-report.md",
+      "old_url_guess": "/money-finance/loans-credit/cibil-free-annual-report/",
+      "new_slug": "credit-scores-reports-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/cibil-free-annual-report.md",
+      "old_url_guess": null,
+      "new_slug": "credit-scores-reports-india",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 02-cibil-free-annual-report.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/loans-credit/credit-reports/03-credit-score-build-at-22-cibil-mechanics.md",
+      "old_url_guess": "/money-finance/loans-credit/credit-score-build-at-22-cibil-mechanics/",
+      "new_slug": "credit-scores-reports-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/credit-score-build-at-22-cibil-mechanics.md",
+      "old_url_guess": null,
+      "new_slug": "credit-scores-reports-india",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 03-credit-score-build-at-22-cibil-mechanics.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/loans-credit/home-loans/01-home-loan-emi-breakup-principal-interest.md",
+      "old_url_guess": "/money-finance/loans-credit/home-loan-emi-breakup-principal-interest/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "target: loans/home-loans"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/home-loan-emi-breakup-principal-interest.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "note": "duplicate of oriz-site library 01-home-loan-emi-breakup-principal-interest.md; target: loans/home-loans"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/loans-credit/home-loans/02-prepay-home-loan-or-invest-the-surplus.md",
+      "old_url_guess": "/money-finance/loans-credit/prepay-home-loan-or-invest-the-surplus/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "target: loans/home-loans or loans/repayment-recovery"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/prepay-home-loan-or-invest-the-surplus.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "note": "duplicate of oriz-site library 02-prepay-home-loan-or-invest-the-surplus.md; target: loans/home-loans or loans/repayment-recovery"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/education-learning/education-financing/paying-for-education/01-education-loan-moratorium-80e-collateral.md",
+      "old_url_guess": "/education-learning/education-financing/education-loan-moratorium-80e-collateral/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "target: loans/education-loans; remap 80E to the 2025 Act"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/education-loan-moratorium-80e-collateral.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "note": "duplicate of oriz-site library 01-education-loan-moratorium-80e-collateral.md; target: loans/education-loans; remap 80E to the 2025 Act"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/education-learning/education-financing/paying-for-education/02-kids-education-corpus-planning.md",
+      "old_url_guess": "/education-learning/education-financing/kids-education-corpus-planning/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "goal planning; may fit invest/planning/kids-and-family-goals better"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/kids-education-corpus-planning.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "note": "duplicate of oriz-site library 02-kids-education-corpus-planning.md; goal planning; may fit invest/planning/kids-and-family-goals better"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/health-insurance/health-insurance/health-cover/01-health-insurance-room-rent-capping.md",
+      "old_url_guess": "/health-insurance/health-insurance/health-insurance-room-rent-capping/",
+      "new_slug": "health-insurance-policy-fine-print-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/health-insurance-room-rent-capping.md",
+      "old_url_guess": null,
+      "new_slug": "health-insurance-policy-fine-print-india",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 01-health-insurance-room-rent-capping.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/health-insurance/health-insurance/health-cover/02-waiting-periods-health-insurance.md",
+      "old_url_guess": "/health-insurance/health-insurance/waiting-periods-health-insurance/",
+      "new_slug": "health-insurance-policy-fine-print-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/waiting-periods-health-insurance.md",
+      "old_url_guess": null,
+      "new_slug": "health-insurance-policy-fine-print-india",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 02-waiting-periods-health-insurance.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/health-insurance/health-insurance/health-cover/03-super-topup-health-plans.md",
+      "old_url_guess": "/health-insurance/health-insurance/super-topup-health-plans/",
+      "new_slug": "health-insurance-policy-fine-print-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/super-topup-health-plans.md",
+      "old_url_guess": null,
+      "new_slug": "health-insurance-policy-fine-print-india",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 03-super-topup-health-plans.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/health-insurance/health-insurance/health-cover/04-riders-worth-buying-and-worthless-ones.md",
+      "old_url_guess": "/health-insurance/health-insurance/riders-worth-buying-and-worthless-ones/",
+      "new_slug": "health-insurance-policy-fine-print-india",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/riders-worth-buying-and-worthless-ones.md",
+      "old_url_guess": null,
+      "new_slug": "health-insurance-policy-fine-print-india",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 04-riders-worth-buying-and-worthless-ones.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/health-insurance/life-insurance/life-cover/01-term-insurance-claim-rejection-reasons.md",
+      "old_url_guess": "/health-insurance/life-insurance/term-insurance-claim-rejection-reasons/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "target: life-insurance/claims-and-disclosure"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/term-insurance-claim-rejection-reasons.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "note": "duplicate of oriz-site library 01-term-insurance-claim-rejection-reasons.md; target: life-insurance/claims-and-disclosure"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/health-insurance/motor-insurance/motor-cover/01-motor-insurance-zero-dep-vs-comprehensive.md",
+      "old_url_guess": "/health-insurance/motor-insurance/motor-insurance-zero-dep-vs-comprehensive/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "target: general-insurance/motor-insurance"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/motor-insurance-zero-dep-vs-comprehensive.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "note": "duplicate of oriz-site library 01-motor-insurance-zero-dep-vs-comprehensive.md; target: general-insurance/motor-insurance"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/index.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-1-introduction-and-shopping.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-1-introduction-and-shopping/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-10-sbi-card.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-10-sbi-card/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-11-bobcard.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-11-bobcard/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-12-hsbc-india.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-12-hsbc-india/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-13-standard-chartered.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-13-standard-chartered/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-14-rbl-bank.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-14-rbl-bank/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-15-yes-bank.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-15-yes-bank/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-16-neobanks-and-metal.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-16-neobanks-and-metal/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-17-sib-csb.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-17-sib-csb/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-18-rupay-upi-masterlist.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-18-rupay-upi-masterlist/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-19-tcs-employee-strategy.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-19-tcs-employee-strategy/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-2-hdfc-bank.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-2-hdfc-bank/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-20-final-comparisons.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-20-final-comparisons/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-21-exhaustive-directory.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-21-exhaustive-directory/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-24-dhanlaxmi-bank.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-24-dhanlaxmi-bank/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-3-icici-bank.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-3-icici-bank/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-4-axis-bank.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-4-axis-bank/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-5-kotak-mahindra.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-5-kotak-mahindra/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-6-idfc-first-bank.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-6-idfc-first-bank/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-7-au-small-finance.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-7-au-small-finance/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-8-federal-bank.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-8-federal-bank/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/part-9-indusind-bank.mdx",
+      "old_url_guess": "/blog/lifetime-free-credit-cards-india/part-9-indusind-bank/",
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "method, rules and fee checks merged into the pillar; bank-by-bank card lists and employer-targeted offers were not re-verified and are not republished"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/nri/nri-money/01-nre-vs-nro-accounts-explained.md",
+      "old_url_guess": "/money-finance/nri/nre-vs-nro-accounts-explained/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "target: accounts-deposits/nri-accounts; round21-prep maps the nri set to the tax hub, so the tax side stays with tax"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/nre-vs-nro-accounts-explained.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "note": "duplicate of oriz-site library item; target: accounts-deposits/nri-accounts; round21-prep maps the nri set to the tax hub, so the tax side stays with tax"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/nri/nri-money/04-lrs-remittances-250k-usd.md",
+      "old_url_guess": "/money-finance/nri/lrs-remittances-250k-usd/",
+      "new_slug": null,
+      "status": "pending",
+      "note": "target: upi-payments/international-money; TCS part belongs to the tax hub"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/lrs-remittances-250k-usd.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "note": "duplicate of oriz-site library item; target: upi-payments/international-money; TCS part belongs to the tax hub"
+    }
+  ]
+}
