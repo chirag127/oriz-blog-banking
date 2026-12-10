@@ -2,9 +2,9 @@
   "hub": "banking",
   "generated": "2026-12-11",
   "counts": {
-    "merged": 49,
-    "migrated": 2,
-    "pending": 20
+    "merged": 53,
+    "migrated": 10,
+    "pending": 8
   },
   "items": [
     {
@@ -101,30 +101,30 @@
     {
       "old_path": "oriz-site/src/content/library/money-finance/loans-credit/credit-and-borrowing/02-personal-loan-vs-gold-loan-cost.md",
       "old_url_guess": "/money-finance/loans-credit/personal-loan-vs-gold-loan-cost/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "target: loans/personal-loans or loans/gold-loans"
+      "new_slug": "personal-loan-vs-gold-loan-india",
+      "status": "migrated",
+      "note": "target: loans/personal-loans or loans/gold-loans; rewritten 2026-12-11 with RBI 2025 gold directions"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/personal-loan-vs-gold-loan-cost.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
-      "note": "duplicate of oriz-site library 02-personal-loan-vs-gold-loan-cost.md; target: loans/personal-loans or loans/gold-loans"
+      "new_slug": "personal-loan-vs-gold-loan-india",
+      "status": "migrated",
+      "note": "duplicate of oriz-site library 02-personal-loan-vs-gold-loan-cost.md; target: loans/personal-loans or loans/gold-loans; rewritten 2026-12-11 with RBI 2025 gold directions"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/loans-credit/credit-and-borrowing/03-buy-now-pay-later-bnpl-fine-print.md",
       "old_url_guess": "/money-finance/loans-credit/buy-now-pay-later-bnpl-fine-print/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "target: loans/digital-lending-bnpl"
+      "new_slug": "bnpl-digital-lending-rules-india",
+      "status": "migrated",
+      "note": "target: loans/digital-lending-bnpl; rewritten 2026-12-11 with Digital Lending Directions 2025"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/buy-now-pay-later-bnpl-fine-print.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
-      "note": "duplicate of oriz-site library 03-buy-now-pay-later-bnpl-fine-print.md; target: loans/digital-lending-bnpl"
+      "new_slug": "bnpl-digital-lending-rules-india",
+      "status": "migrated",
+      "note": "duplicate of oriz-site library 03-buy-now-pay-later-bnpl-fine-print.md; target: loans/digital-lending-bnpl; rewritten 2026-12-11 with Digital Lending Directions 2025"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/loans-credit/credit-reports/01-cibil-score-mechanics-factors.md",
@@ -168,58 +168,58 @@
     {
       "old_path": "oriz-site/src/content/library/money-finance/loans-credit/home-loans/01-home-loan-emi-breakup-principal-interest.md",
       "old_url_guess": "/money-finance/loans-credit/home-loan-emi-breakup-principal-interest/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "target: loans/home-loans"
+      "new_slug": "home-loan-emi-prepayment-india",
+      "status": "migrated",
+      "note": "target: loans/home-loans; rewritten 2026-12-11; crossover month corrected to 143"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/home-loan-emi-breakup-principal-interest.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
-      "note": "duplicate of oriz-site library 01-home-loan-emi-breakup-principal-interest.md; target: loans/home-loans"
+      "new_slug": "home-loan-emi-prepayment-india",
+      "status": "migrated",
+      "note": "duplicate of oriz-site library 01-home-loan-emi-breakup-principal-interest.md; target: loans/home-loans; rewritten 2026-12-11; crossover month corrected to 143"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/loans-credit/home-loans/02-prepay-home-loan-or-invest-the-surplus.md",
       "old_url_guess": "/money-finance/loans-credit/prepay-home-loan-or-invest-the-surplus/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "target: loans/home-loans or loans/repayment-recovery"
+      "new_slug": "home-loan-emi-prepayment-india",
+      "status": "merged",
+      "note": "target: loans/home-loans or loans/repayment-recovery; merged 2026-12-11 into the home loan EMI and prepayment post"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/prepay-home-loan-or-invest-the-surplus.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
-      "note": "duplicate of oriz-site library 02-prepay-home-loan-or-invest-the-surplus.md; target: loans/home-loans or loans/repayment-recovery"
+      "new_slug": "home-loan-emi-prepayment-india",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 02-prepay-home-loan-or-invest-the-surplus.md; target: loans/home-loans or loans/repayment-recovery; merged 2026-12-11 into the home loan EMI and prepayment post"
     },
     {
       "old_path": "oriz-site/src/content/library/education-learning/education-financing/paying-for-education/01-education-loan-moratorium-80e-collateral.md",
       "old_url_guess": "/education-learning/education-financing/education-loan-moratorium-80e-collateral/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "target: loans/education-loans; remap 80E to the 2025 Act"
+      "new_slug": "education-loans-india-moratorium-tax",
+      "status": "migrated",
+      "note": "target: loans/education-loans; remap 80E to the 2025 Act; rewritten 2026-12-11; 80E remapped to section 129, old regime only"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/education-loan-moratorium-80e-collateral.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
-      "note": "duplicate of oriz-site library 01-education-loan-moratorium-80e-collateral.md; target: loans/education-loans; remap 80E to the 2025 Act"
+      "new_slug": "education-loans-india-moratorium-tax",
+      "status": "migrated",
+      "note": "duplicate of oriz-site library 01-education-loan-moratorium-80e-collateral.md; target: loans/education-loans; remap 80E to the 2025 Act; rewritten 2026-12-11; 80E remapped to section 129, old regime only"
     },
     {
       "old_path": "oriz-site/src/content/library/education-learning/education-financing/paying-for-education/02-kids-education-corpus-planning.md",
       "old_url_guess": "/education-learning/education-financing/kids-education-corpus-planning/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "goal planning; may fit invest/planning/kids-and-family-goals better"
+      "new_slug": "education-loans-india-moratorium-tax",
+      "status": "merged",
+      "note": "goal planning; may fit invest/planning/kids-and-family-goals better; loan-versus-savings part merged 2026-12-11; SIP goal planning left to invest/planning/kids-and-family-goals"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/kids-education-corpus-planning.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
-      "note": "duplicate of oriz-site library 02-kids-education-corpus-planning.md; goal planning; may fit invest/planning/kids-and-family-goals better"
+      "new_slug": "education-loans-india-moratorium-tax",
+      "status": "merged",
+      "note": "duplicate of oriz-site library 02-kids-education-corpus-planning.md; goal planning; may fit invest/planning/kids-and-family-goals better; loan-versus-savings part merged 2026-12-11; SIP goal planning left to invest/planning/kids-and-family-goals"
     },
     {
       "old_path": "oriz-site/src/content/library/health-insurance/health-insurance/health-cover/01-health-insurance-room-rent-capping.md",
