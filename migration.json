@@ -3,8 +3,8 @@
   "generated": "2026-12-11",
   "counts": {
     "merged": 53,
-    "migrated": 10,
-    "pending": 8
+    "migrated": 18,
+    "pending": 0
   },
   "items": [
     {
@@ -276,30 +276,30 @@
     {
       "old_path": "oriz-site/src/content/library/health-insurance/life-insurance/life-cover/01-term-insurance-claim-rejection-reasons.md",
       "old_url_guess": "/health-insurance/life-insurance/term-insurance-claim-rejection-reasons/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "target: life-insurance/claims-and-disclosure"
+      "new_slug": "term-insurance-claim-rejection-reasons-india",
+      "status": "migrated",
+      "note": "target: life-insurance/claims-and-disclosure; rewritten 2026-12-11 with IRDAI 2024 claim timelines"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/term-insurance-claim-rejection-reasons.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
-      "note": "duplicate of oriz-site library 01-term-insurance-claim-rejection-reasons.md; target: life-insurance/claims-and-disclosure"
+      "new_slug": "term-insurance-claim-rejection-reasons-india",
+      "status": "migrated",
+      "note": "duplicate of oriz-site library 01-term-insurance-claim-rejection-reasons.md; target: life-insurance/claims-and-disclosure; rewritten 2026-12-11 with IRDAI 2024 claim timelines"
     },
     {
       "old_path": "oriz-site/src/content/library/health-insurance/motor-insurance/motor-cover/01-motor-insurance-zero-dep-vs-comprehensive.md",
       "old_url_guess": "/health-insurance/motor-insurance/motor-insurance-zero-dep-vs-comprehensive/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "target: general-insurance/motor-insurance"
+      "new_slug": "motor-insurance-zero-dep-idv-ncb-india",
+      "status": "migrated",
+      "note": "target: general-insurance/motor-insurance; rewritten 2026-12-11; worked claim corrected"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/motor-insurance-zero-dep-vs-comprehensive.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
-      "note": "duplicate of oriz-site library 01-motor-insurance-zero-dep-vs-comprehensive.md; target: general-insurance/motor-insurance"
+      "new_slug": "motor-insurance-zero-dep-idv-ncb-india",
+      "status": "migrated",
+      "note": "duplicate of oriz-site library 01-motor-insurance-zero-dep-vs-comprehensive.md; target: general-insurance/motor-insurance; rewritten 2026-12-11; worked claim corrected"
     },
     {
       "old_path": "oriz-site/content/blog/lifetime-free-credit-cards-india/index.mdx",
@@ -465,30 +465,30 @@
     {
       "old_path": "oriz-site/src/content/library/money-finance/nri/nri-money/01-nre-vs-nro-accounts-explained.md",
       "old_url_guess": "/money-finance/nri/nre-vs-nro-accounts-explained/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "target: accounts-deposits/nri-accounts; round21-prep maps the nri set to the tax hub, so the tax side stays with tax"
+      "new_slug": "nre-vs-nro-fcnr-accounts-india",
+      "status": "migrated",
+      "note": "target: accounts-deposits/nri-accounts; round21-prep maps the nri set to the tax hub, so the tax side stays with tax; rewritten 2026-12-11; Form 15G error fixed; tax filing side stays with the tax hub"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/nre-vs-nro-accounts-explained.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
-      "note": "duplicate of oriz-site library item; target: accounts-deposits/nri-accounts; round21-prep maps the nri set to the tax hub, so the tax side stays with tax"
+      "new_slug": "nre-vs-nro-fcnr-accounts-india",
+      "status": "migrated",
+      "note": "duplicate of oriz-site library item; target: accounts-deposits/nri-accounts; round21-prep maps the nri set to the tax hub, so the tax side stays with tax; rewritten 2026-12-11; Form 15G error fixed; tax filing side stays with the tax hub"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/nri/nri-money/04-lrs-remittances-250k-usd.md",
       "old_url_guess": "/money-finance/nri/lrs-remittances-250k-usd/",
-      "new_slug": null,
-      "status": "pending",
-      "note": "target: upi-payments/international-money; TCS part belongs to the tax hub"
+      "new_slug": "lrs-outward-remittances-forex-india",
+      "status": "migrated",
+      "note": "target: upi-payments/international-money; TCS part belongs to the tax hub; rewritten 2026-12-11 with Rs 10 lakh threshold and FY 2026-27 TCS; tax filing side stays with the tax hub"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/lrs-remittances-250k-usd.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
-      "note": "duplicate of oriz-site library item; target: upi-payments/international-money; TCS part belongs to the tax hub"
+      "new_slug": "lrs-outward-remittances-forex-india",
+      "status": "migrated",
+      "note": "duplicate of oriz-site library item; target: upi-payments/international-money; TCS part belongs to the tax hub; rewritten 2026-12-11 with Rs 10 lakh threshold and FY 2026-27 TCS; tax filing side stays with the tax hub"
     }
   ]
 }
