@@ -12,7 +12,7 @@ license: "MIT"
 
 ## Location
 
-- `chirag127/oriz-blog-banking`, the submodule `hubs/oriz-blog-banking` of the blog umbrella `chirag127/oriz-guides`, which is the `guides/` submodule of the top umbrella `chirag127/oriz` (moved 2026-12-11).
+- `chirag127/oriz-blog-banking`, the submodule `hubs/oriz-blog-banking` of the blog umbrella `chirag127/oriz-guides`, which is the `guides/` submodule of the top umbrella `chirag127/oriz-root` (moved 2026-12-11).
 - Shared blog assets (`/blog/` index, `/blog/rss.xml`, redirects, cross-hub checks, taxonomy and blog rules) live in the umbrella.
 
 ## Layout

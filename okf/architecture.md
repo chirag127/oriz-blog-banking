@@ -52,5 +52,5 @@ generated:
 
 ## Repository location (2026-12-11)
 
-- Submodule `hubs/oriz-blog-banking` of `chirag127/oriz-guides` (blog umbrella), which sits at `guides/` in `chirag127/oriz` (top umbrella).
+- Submodule `hubs/oriz-blog-banking` of `chirag127/oriz-guides` (blog umbrella), which sits at `guides/` in `chirag127/oriz-root` (top umbrella).
 - The build uses no paths outside this repository. Kit packages (`@chirag127/layout`, `seo`, `consent`, `ads`) install from `vendor/*.tgz`, so the move needed no code or CI change.
