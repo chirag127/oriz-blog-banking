@@ -2,8 +2,8 @@
   "hub": "banking",
   "generated": "2026-12-11",
   "counts": {
-    "merged": 60,
-    "migrated": 20,
+    "merged": 64,
+    "migrated": 21,
     "pending": 0
   },
   "items": [
@@ -552,6 +552,41 @@
       "new_slug": "corporate-nbfc-fixed-deposits-risk-india",
       "status": "merged",
       "note": "arthanomy explainer (URL is a guess from the old route pattern); deposit-taking versus non-deposit-taking, what supervision protects, insolvency route and Ombudsman coverage merged 2026-12-11; scale-based regulation layers left out of a depositor post"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/rbi-role-and-functions.mdx",
+      "old_url_guess": "/arthanomy/articles/rbi-role-and-functions/",
+      "new_slug": "rbi-repo-rate-fd-loan-rates-india",
+      "status": "migrated",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); rewritten 2026-12-11 as accounts-deposits/fixed-recurring-deposits with the 4 December 2026 MPC rates (repo 6.00%, SDF 5.75%, MSF and Bank Rate 6.25%) and the 9% CRAR"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/repo-reverse-repo-and-the-liquidity-corridor.mdx",
+      "old_url_guess": "/arthanomy/articles/repo-reverse-repo-and-the-liquidity-corridor/",
+      "new_slug": "rbi-repo-rate-fd-loan-rates-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); corridor logic and transmission to loans and deposits merged 2026-12-11 with the live corridor and a worked EMI and tenure example"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/rbi-stance-and-regulatory-context.mdx",
+      "old_url_guess": "/arthanomy/articles/rbi-stance-and-regulatory-context/",
+      "new_slug": "rbi-repo-rate-fd-loan-rates-india",
+      "status": "merged",
+      "note": "arthanomy digital-assets explainer (URL is a guess from the old route pattern); the RBI record (6 April 2018 circular, 4 March 2020 Supreme Court judgment, 31 May 2021 clarification) merged 2026-12-11 as a short section; the old article had left these dates unverified; crypto tax and investing belong to the tax and invest hubs"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/payment-systems-and-upi-rails.mdx",
+      "old_url_guess": "/arthanomy/articles/payment-systems-and-upi-rails/",
+      "new_slug": "upi-autopay-mandates-payment-disputes-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); four layers of a payment, instant finality and card chargeback versus UPI merged 2026-12-11 into upi-payments/upi, plus NEFT/RTGS name look-up and continuous cheque clearing"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/rbi-ombudsman-for-banking-and-payment-frauds.mdx",
+      "old_url_guess": "/arthanomy/articles/rbi-ombudsman-for-banking-and-payment-frauds/",
+      "new_slug": "failed-transactions-refunds-rbi-ombudsman-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); coverage, filing deadlines, appeal window, 14448 helpline and record-keeping merged 2026-12-11 into upi-payments/fraud-and-disputes; filing deadlines corrected to the RB-IOS 2026 text (90 days after a reply, 1 year and 30 days without a reply)"
     }
   ]
 }

@@ -24,6 +24,8 @@ sources:
   - https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13374
   - https://rbikehtahai.rbi.org.in/limit-your-loss-circular.html
   - https://www.rbi.org.in/commonman/english/scripts/Notification.aspx?Id=2623
+  - https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12759
+  - https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12891
   - https://www.psr.org.uk/information-for-consumers/app-fraud-reimbursement-protections/
   - https://www.consumerfinance.gov/rules-policy/regulations/1005/6/
 ---
@@ -100,7 +102,22 @@ Four habits prevent it:
 | NEFT | Routine bank transfers of any size, no upper limit | Half-hourly batches, 24x7 | Free online for savings accounts |
 | RTGS | High-value transfers (Rs 2 lakh and above) | Real-time gross settlement, 24x7 | Free online |
 
-Check your bank's IFSC carefully before an NEFT, RTGS or IMPS transfer; once money settles into the wrong valid account, reversing it needs the recipient's consent or a bank dispute.
+Check your bank's IFSC carefully before an NEFT, RTGS or IMPS transfer; once money settles into the wrong valid account, reversing it needs the recipient's consent or a bank dispute. Since **1 April 2025**, RBI requires banks to offer a **beneficiary name look-up** in internet and mobile banking for NEFT and RTGS, so you can see the account holder's name before you send. Use it every time.
+
+Cheques are faster too. RBI moved the Cheque Truncation System to **continuous clearing**: phase 1 began on 4 October 2025 and phase 2 on 3 January 2026, so a cheque now clears within the same working day instead of the next day or later.
+
+## How a UPI payment actually moves
+
+A tap in your app sets off four layers, each run by someone different:
+
+| Layer | What it is | Who runs it |
+| --- | --- | --- |
+| Account | Your bank account, credit line or wallet balance | Your bank or wallet issuer |
+| Rail | The system that carries the instruction | NPCI for UPI and IMPS; RBI for NEFT and RTGS |
+| Settlement | Banks squaring up with each other | Settled through RBI accounts |
+| Interface | The app, QR code or card | Your UPI app or payment company |
+
+UPI is an instruction layer: the app holds no money of its own. Because value moves the moment you authorise it, there is **no grace period to recall a payment**. That is why the most common fraud is not hacking but persuading you to authorise a genuine payment. Card payments are different: the card network rules give a chargeback window, which UPI does not have in the same form.
 
 ## Unauthorised transactions: RBI liability rules
 
@@ -153,3 +170,4 @@ India's unauthorised-transaction protection is strong when you report fast. Wher
 - Updated UPI AutoPay no-AFA limits to include the Rs 1 lakh threshold for insurance, mutual funds and credit card bills, and clarified the 24-hour pre-debit notification rule.
 - Added 2024-2025 NPCI higher-value P2M UPI limits (hospitals, education, tax, capital markets, insurance, travel, card bills) and current UPI Lite caps (Rs 1,000 / Rs 5,000).
 - Added the full RBI 2017 unauthorised-transaction liability table and UK/US comparison.
+- Merged our explainer on payment systems and the UPI rails: the four layers of a payment, why instant settlement removes the recall window, and card chargebacks versus UPI. Added the NEFT/RTGS beneficiary name look-up (from 1 April 2025) and continuous cheque clearing (October 2025 and January 2026).
