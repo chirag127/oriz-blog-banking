@@ -2,8 +2,8 @@
   "hub": "banking",
   "generated": "2026-12-11",
   "counts": {
-    "merged": 54,
-    "migrated": 18,
+    "merged": 60,
+    "migrated": 20,
     "pending": 0
   },
   "items": [
@@ -496,6 +496,62 @@
       "new_slug": "term-insurance-claim-rejection-reasons-india",
       "status": "merged",
       "note": "arthanomy explainer (old site chirag127.github.io/arthanomy, archived; URL is a guess from the old route pattern); merged 2026-12-11 into life-insurance/claims-and-disclosure: underwriting and adverse selection, section 45 materiality, fraud, silence and agent rules, three meanings of pre-existing condition, worked example, Consumer Protection Act 2019 mis-selling route with 2021 pecuniary limits; open moratorium length resolved as the 3-year section 45 bar"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/banking-cash/banking-safety-deposits-fd.mdx",
+      "old_url_guess": "/dhanpedia/articles/banking-safety-deposits-fd/",
+      "new_slug": "bank-types-cooperative-small-finance-deposit-safety-india",
+      "status": "merged",
+      "note": "DhanPedia article (old site chirag127.github.io/dhanpedia, URL from the articles/[id] route); deposit-safety, bank-category, payments-bank and where-to-keep-cash parts merged 2026-12-11 into accounts-deposits/deposit-safety; FD mechanics went to bank-accounts-fixed-deposits-dicgc-india; weekly credit reporting already covered by credit-scores-reports-india. Corrected: bank sweep-in FDs stay DICGC-insured (old text said they become mutual funds); dropped an unverified Rs 25 lakh SFB per-depositor cap, old TDS thresholds and stale repo rate"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/drafts/armm-handbook/12-ch03-banking-deposits.md",
+      "old_url_guess": null,
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged",
+      "note": "unpublished handbook draft; banking parts (bank landscape, DICGC, BSBDA Directions 2025 from 1 April 2026, FD and RD mechanics) merged 2026-12-11 into accounts-deposits/savings-accounts and the bank-types deposit-safety post; small savings schemes (PPF, NSC, SSA, SCSS, MIS) belong to the invest hub; old TDS thresholds Rs 40,000 / 50,000 superseded by Rs 50,000 / 1,00,000 under section 393"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/bank-fixed-deposit-anatomy.mdx",
+      "old_url_guess": "/arthanomy/articles/bank-fixed-deposit-anatomy/",
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged",
+      "note": "arthanomy explainer (old site chirag127.github.io/arthanomy, archived; URL is a guess from the old route pattern); merged 2026-12-11: effective annual rate table, two-offer worked example (recomputed Rs 6,12,522 vs Rs 6,14,813), premature-withdrawal recalculation, 7-day no-interest rule and Rs 1 crore non-callable deposits from RBI Interest Rate on Deposits Directions 2025"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/recurring-deposit-and-savings-account-economics.mdx",
+      "old_url_guess": "/arthanomy/articles/recurring-deposit-and-savings-account-economics/",
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); merged 2026-12-11: real return on idle cash (-1.90% at 3% rate and 5% inflation), why an RD earns less than an FD at the same rate"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/scheduled-commercial-banks-structure.mdx",
+      "old_url_guess": "/arthanomy/articles/scheduled-commercial-banks-structure/",
+      "new_slug": "bank-types-cooperative-small-finance-deposit-safety-india",
+      "status": "migrated",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); rewritten 2026-12-11 as accounts-deposits/deposit-safety with the payments bank Rs 2 lakh cap, the DICGC section 18A 90-day payout and the RB-IOS 2026 thresholds"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/cooperative-bank-deposits-and-insurance-limits.mdx",
+      "old_url_guess": "/arthanomy/articles/cooperative-bank-deposits-and-insurance-limits/",
+      "new_slug": "bank-types-cooperative-small-finance-deposit-safety-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); merged 2026-12-11: extra FD rate as a credit spread, splitting deposits across independent banks, the annual-report check before a large deposit, credit societies not insured"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/corporate-fixed-deposits-and-nbfc-deposit-risk.mdx",
+      "old_url_guess": "/arthanomy/articles/corporate-fixed-deposits-and-nbfc-deposit-risk/",
+      "new_slug": "corporate-nbfc-fixed-deposits-risk-india",
+      "status": "migrated",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); rewritten 2026-12-11 as accounts-deposits/deposit-safety with RBI's NBFC deposit rules (12 to 60 months, 12.5% ceiling, BBB- minimum rating renewed yearly), expected-loss worked example, warning signs and IBC claim steps"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/non-banking-financial-companies.mdx",
+      "old_url_guess": "/arthanomy/articles/non-banking-financial-companies/",
+      "new_slug": "corporate-nbfc-fixed-deposits-risk-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); deposit-taking versus non-deposit-taking, what supervision protects, insolvency route and Ombudsman coverage merged 2026-12-11; scale-based regulation layers left out of a depositor post"
     }
   ]
 }
