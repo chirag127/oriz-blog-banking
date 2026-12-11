@@ -2,8 +2,8 @@
   "hub": "banking",
   "generated": "2026-12-11",
   "counts": {
-    "merged": 69,
-    "migrated": 21,
+    "merged": 75,
+    "migrated": 22,
     "pending": 0
   },
   "items": [
@@ -622,6 +622,55 @@
       "new_slug": "life-insurance-india-complete-guide",
       "status": "merged",
       "note": "DhanPedia article (URL from the articles/[id] route); term sizing, disability gap and rider parts merged 2026-12-11 into the life insurance pillar with IRDAI Saral Suraksha Bima; health, motor, home and travel parts already covered by the health fine-print and general insurance posts. Dropped errors: undiscounted 28 x income cover example and a Rs 1.5 to 3 lakh a year price for Rs 1 crore term cover"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/group-insurance-through-employers.mdx",
+      "old_url_guess": "/arthanomy/articles/group-insurance-through-employers/",
+      "new_slug": "employer-group-insurance-ayushman-bharat-india",
+      "status": "migrated",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); rewritten 2026-12-11 as health-insurance/group-and-public-cover with IRDAI 2024 group-to-individual migration credit, EDLI Rs 2.5 lakh to Rs 7 lakh and Ayushman Bharat PM-JAY incl. the 29 October 2024 expansion to all aged 70+"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/health-insurance-as-risk-transfer.mdx",
+      "old_url_guess": "/arthanomy/articles/health-insurance-as-risk-transfer/",
+      "new_slug": "health-insurance-policy-fine-print-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); indemnity versus fixed benefit, sub-limits, co-pay and non-payable items merged 2026-12-11; room-rent and waiting-period parts already covered"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/property-insurance-and-disaster-risk.mdx",
+      "old_url_guess": "/arthanomy/articles/property-insurance-and-disaster-risk/",
+      "new_slug": "home-insurance-bharat-griha-raksha-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); reading a policy from its exclusions, loss of rent for landlords and disaster document safety merged 2026-12-11; underinsurance arithmetic already covered by the Bharat Griha Raksha section"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/insurance-mis-selling-red-flags.mdx",
+      "old_url_guess": "/arthanomy/articles/insurance-mis-selling-red-flags/",
+      "new_slug": "insurance-complaints-bima-bharosa-ombudsman-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); red flags, evidence list and the free-look route merged 2026-12-11 into general-insurance/buying-and-complaints"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/irdai-protections-for-policyholders.mdx",
+      "old_url_guess": "/arthanomy/articles/irdai-protections-for-policyholders/",
+      "new_slug": "insurance-complaints-bima-bharosa-ombudsman-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); benefit illustration, commission, free-look and surrender protections merged 2026-12-11; surrender value rules already in ulip-endowment-returns-surrender-india"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/irdai-and-insurance-regulation.mdx",
+      "old_url_guess": "/arthanomy/articles/irdai-and-insurance-regulation/",
+      "new_slug": "insurance-complaints-bima-bharosa-ombudsman-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); what IRDAI regulates and the 150% minimum solvency ratio merged 2026-12-11; grievance route already covered"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/insurance/insurance-claims-ulip-mis-selling.mdx",
+      "old_url_guess": "/dhanpedia/articles/insurance-claims-ulip-mis-selling/",
+      "new_slug": "insurance-complaints-bima-bharosa-ombudsman-india",
+      "status": "merged",
+      "note": "DhanPedia article (URL from the articles/[id] route); mis-selling red flags and the solvency check merged 2026-12-11; ULIP maths already in ulip-endowment-returns-surrender-india; claim timelines already in the claim and health posts. Not republished: claim-ratio and rejection statistics attributed to an 'IRDAI Annual Report 2026' that could not be traced to a primary table, and the old '2-year suicide window' (12 months under current IRDAI rules)"
     }
   ]
 }
