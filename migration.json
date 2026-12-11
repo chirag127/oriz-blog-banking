@@ -2,7 +2,7 @@
   "hub": "banking",
   "generated": "2026-12-11",
   "counts": {
-    "merged": 80,
+    "merged": 86,
     "migrated": 22,
     "pending": 0
   },
@@ -706,6 +706,48 @@
       "new_slug": "lrs-outward-remittances-forex-india",
       "status": "merged",
       "note": "arthanomy explainer (URL is a guess from the old route pattern); spread measurement worked example, wire timing and MT103 merged 2026-12-11 into upi-payments/international-money; TCS already covered"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/india-credit-cards-cost-before-cashback.md",
+      "old_url_guess": null,
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); net annual value formula, waiver rules and dated fee examples merged into the fees section"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/india-lifetime-free-credit-cards.md",
+      "old_url_guess": null,
+      "new_slug": "credit-cards-india-complete-guide",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); three meanings of free table merged into the lifetime free section"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/india-lifetime-free-fd-backed-credit-cards.md",
+      "old_url_guess": null,
+      "new_slug": "secured-credit-card-fd-india",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); minimum-everything checklist, deposit-to-limit table, FD questions and three dated examples merged; the 32-card comparison tables were not republished because partner offers change often"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/india-debit-card-annual-fees.md",
+      "old_url_guess": null,
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); card tariff vs account, four cost types and SBI 2026 fee example merged as a debit card fees section"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/india-free-upi-apps.md",
+      "old_url_guess": null,
+      "new_slug": "upi-autopay-mandates-payment-disputes-india",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); transfer vs extra service table merged as a new section"
+    },
+    {
+      "old_path": "blog-oriz-in/src/content/posts/india-cashback-apps-real-value.md",
+      "old_url_guess": null,
+      "new_slug": "upi-autopay-mandates-payment-disputes-india",
+      "status": "merged",
+      "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); Google Pay, Paytm and CashKaro reward rules and the realised-saving formula merged"
     }
   ]
 }
