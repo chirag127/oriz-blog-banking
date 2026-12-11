@@ -2,7 +2,7 @@
   "hub": "banking",
   "generated": "2026-12-11",
   "counts": {
-    "merged": 75,
+    "merged": 80,
     "migrated": 22,
     "pending": 0
   },
@@ -671,6 +671,41 @@
       "new_slug": "insurance-complaints-bima-bharosa-ombudsman-india",
       "status": "merged",
       "note": "DhanPedia article (URL from the articles/[id] route); mis-selling red flags and the solvency check merged 2026-12-11; ULIP maths already in ulip-endowment-returns-surrender-india; claim timelines already in the claim and health posts. Not republished: claim-ratio and rejection statistics attributed to an 'IRDAI Annual Report 2026' that could not be traced to a primary table, and the old '2-year suicide window' (12 months under current IRDAI rules)"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/personal-finance/pf-credit-loans-debt.mdx",
+      "old_url_guess": "/dhanpedia/articles/pf-credit-loans-debt/",
+      "new_slug": "loans-india-complete-guide",
+      "status": "merged",
+      "note": "DhanPedia article (URL from the articles/[id] route); cash-flow stress test and debt pay-down order merged 2026-12-11 into the loans pillar; EMI and prepayment maths already in home-loan-emi-prepayment-india; credit-score part merged into credit-scores-reports-india; stale repo rate 5.25% dropped (repo 6.00% from 4 December 2026)"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/drafts/armm-handbook/13-ch04-digital-banking-fema.md",
+      "old_url_guess": null,
+      "new_slug": "upi-autopay-mandates-payment-disputes-india",
+      "status": "merged",
+      "note": "unpublished handbook draft; fraud scripts, 1600 series, .bank.in, Chakshu and the RBI liability directions for transactions from 1 January 2027 (checked against RBI notification Id=13543) merged 2026-12-11 into upi-payments/upi; FEMA and LRS part merged into lrs-outward-remittances-forex-india; fake-loan credit report steps into credit-scores-reports-india; NRI accounts already in nre-vs-nro-fcnr-accounts-india. Not republished: an unverified claim that RBI fined three bureaus in September 2026"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/credit-information-and-bureaus.mdx",
+      "old_url_guess": "/arthanomy/articles/credit-information-and-bureaus/",
+      "new_slug": "credit-scores-reports-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); who supplies bureau data and the four parts of a report merged 2026-12-11 into credit-score/how-scores-work"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/gold-loans-against-ornaments.mdx",
+      "old_url_guess": "/arthanomy/articles/gold-loans-against-ornaments/",
+      "new_slug": "personal-loan-vs-gold-loan-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); gold valuation and the auction surplus and shortfall worked example merged 2026-12-11 into loans/gold-loans"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/remittance-channels-and-banking-practicalities.mdx",
+      "old_url_guess": "/arthanomy/articles/remittance-channels-and-banking-practicalities/",
+      "new_slug": "lrs-outward-remittances-forex-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); spread measurement worked example, wire timing and MT103 merged 2026-12-11 into upi-payments/international-money; TCS already covered"
     }
   ]
 }

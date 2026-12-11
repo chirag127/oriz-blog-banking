@@ -26,6 +26,10 @@ sources:
   - https://www.rbi.org.in/commonman/english/scripts/Notification.aspx?Id=2623
   - https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12759
   - https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12891
+  - https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543
+  - https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12837
+  - https://pib.gov.in/PressReleasePage.aspx?PRID=2191647
+  - https://pib.gov.in/PressReleseDetailm.aspx?PRID=2011383
   - https://www.psr.org.uk/information-for-consumers/app-fraud-reimbursement-protections/
   - https://www.consumerfinance.gov/rules-policy/regulations/1005/6/
 ---
@@ -53,6 +57,8 @@ This post migrates and expands our earlier article on UPI AutoPay and NACH manda
 | UPI AutoPay | Recurring payments set up and managed inside your UPI app. |
 | NACH / e-mandate | Bank-level recurring debit mandate commonly used for loan EMIs and mutual-fund SIPs. |
 | APP scam | Authorised push-payment scam, where a fraudster tricks you into sending money yourself. |
+| SIM swap | A fraudster gets a new SIM for your number, so your OTPs go to their phone. |
+| Shadow reversal | A temporary credit of the disputed amount while the bank investigates. |
 
 ## UPI limits in 2026
 
@@ -156,6 +162,35 @@ flowchart TD
 Never search Google for a bank's customer-care number. Fraudsters buy search ads with fake numbers. Use the number printed on your card or on the bank's official website.
 </Callout>
 
+### The new rules from 1 January 2027
+
+RBI issued revised liability directions on 24 June 2026. They apply to electronic banking transactions made on or after **1 January 2027**:
+
+| Rule | From 1 January 2027 |
+| --- | --- |
+| Window for zero liability in a third-party breach | **5 calendar days** from the date of the transaction (was 3 working days from the alert) |
+| SMS alerts | Compulsory for every electronic transaction above **Rs 500** |
+| Bank's answer to a fraud complaint | Within **45 calendar days** (domestic) or **60 calendar days** (cross-border) |
+| Small-value fraud compensation | For a gross loss up to **Rs 50,000**: **85% of the net loss or Rs 25,000, whichever is less**, once in a lifetime, paid within 5 calendar days of applying |
+| Condition for that compensation | Report to the bank **and** on 1930 or cybercrime.gov.in within 5 calendar days |
+
+Transactions up to 31 December 2026 stay under the 2017 rules above.
+
+## The frauds that work, and the defence
+
+Most losses come from you being persuaded to act, not from a system being hacked.
+
+| The script | The defence |
+| --- | --- |
+| "Your KYC has expired; read out the code we sent" | No bank asks for an OTP, PIN, CVV or password. Hang up and call the number on your card. |
+| "Install this app so we can help you" | Screen-sharing and remote-access apps let them see your OTPs. Never install one at a caller's request. |
+| Your phone suddenly shows no network | Possible SIM swap. Call your operator at once, then your bank to block your accounts. |
+| A "customer care" number from a search result or social media | Use only the number on the bank's own website. Indian bank websites now end in **.bank.in** (RBI deadline 31 October 2025). |
+| "You are selected for a free credit card; pay a small fee" | Banks cannot issue a card without your consent, and do not charge activation fees by phone. |
+| "Enter your PIN to receive money" | You never need a UPI PIN to receive money. A PIN only sends it. |
+
+Two checks help. Banks and other RBI-regulated entities must make service and transaction calls from the **1600** number series (commercial banks from 1 January 2026); promotional calls use **140**. A "bank" call from an ordinary mobile number is a warning sign. Report suspected fraud calls and messages on **Chakshu**, on the government's Sanchar Saathi portal. If money has already left, call **1930** first, because the bank receiving it can sometimes freeze it.
+
 ## India compared with the UK and US
 
 | Protection | India (RBI 2017 circular) | United Kingdom (PSR APP rules) | United States (Regulation E) |
@@ -171,3 +206,4 @@ India's unauthorised-transaction protection is strong when you report fast. Wher
 - Added 2024-2025 NPCI higher-value P2M UPI limits (hospitals, education, tax, capital markets, insurance, travel, card bills) and current UPI Lite caps (Rs 1,000 / Rs 5,000).
 - Added the full RBI 2017 unauthorised-transaction liability table and UK/US comparison.
 - Merged our explainer on payment systems and the UPI rails: the four layers of a payment, why instant settlement removes the recall window, and card chargebacks versus UPI. Added the NEFT/RTGS beneficiary name look-up (from 1 April 2025) and continuous cheque clearing (October 2025 and January 2026).
+- Merged the digital banking safety part of our handbook chapter on digital banking and FEMA: common fraud scripts and defences, the 1600 call series, .bank.in domains, Chakshu, and RBI's revised liability directions for transactions from 1 January 2027 (5 calendar days, Rs 500 alerts, 85% or Rs 25,000 small-value compensation), checked against the RBI notification. The FEMA and LRS part went to our LRS post.

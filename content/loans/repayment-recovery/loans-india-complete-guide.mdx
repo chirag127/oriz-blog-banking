@@ -400,6 +400,28 @@ A **one-time settlement** means the lender accepts less than the full dues. It e
 If an app lends without a named RBI-regulated lender, threatens to message your contacts, or demands money to "release" a loan, it is illegal. Report it at sachet.rbi.org.in and on the National Cyber Crime Reporting Portal (cybercrime.gov.in) or helpline 1930.
 </Callout>
 
+## A cash-flow stress test before any new loan
+
+These are rules of thumb, not RBI rules:
+
+1. **Total EMIs under about 40% of take-home pay.** Count home, car, personal and education EMIs plus card minimums.
+2. **Your emergency fund survives a month with no salary** after paying all EMIs.
+3. **Borrow for things that hold value** (a home, an education) before things that do not.
+4. **Re-check after every rate reset.** A repo change moves floating EMIs within three months; see our [repo rate guide](/blog/rbi-repo-rate-fd-loan-rates-india/).
+
+### Where spare cash should go first
+
+```mermaid
+flowchart TD
+    A[Spare cash] --> B{Any credit card or personal loan debt?}
+    B -->|Yes| C[Pay that off first: the highest rate is a sure return]
+    B -->|No| D{Emergency fund in place?}
+    D -->|No| E[Build it in a sweep-in FD or savings]
+    D -->|Yes| F{Home loan rate above your safe after-tax return?}
+    F -->|Yes| G[Prepay the home loan, choose reduce tenure]
+    F -->|No| H[Invest for your goals; keep EMIs on auto-debit]
+```
+
 ## Picking a loan: a short checklist
 
 1. **Do you need to borrow?** Check whether a cheaper source exists: an FD you can borrow against, an employer advance, or a later purchase.
@@ -442,3 +464,4 @@ Related: [Credit scores and reports](/blog/credit-scores-reports-india/) and the
 - Corrected the old home loan article: the month when principal first exceeds interest on a Rs 50 lakh, 8.5%, 20-year loan is month 143, not "around month 130".
 - Corrected the old personal loan vs gold loan article: a 2% fee on a 12-month EMI loan raises the APR by about 4.5 points, not about 1.6 points, because the balance falls during the year.
 - Added the RBI Integrated Ombudsman Scheme 2026 limits (Rs 30 lakh plus Rs 3 lakh) in force from 1 July 2026.
+- Merged the cash-flow stress test and the order of paying down debt from our older "Credit, loans and debt" article. Its repo rate (5.25%) is out of date; the current rate is in our repo rate guide.
