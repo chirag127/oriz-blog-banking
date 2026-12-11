@@ -2,7 +2,7 @@
   "hub": "banking",
   "generated": "2026-12-11",
   "counts": {
-    "merged": 64,
+    "merged": 69,
     "migrated": 21,
     "pending": 0
   },
@@ -587,6 +587,41 @@
       "new_slug": "failed-transactions-refunds-rbi-ombudsman-india",
       "status": "merged",
       "note": "arthanomy explainer (URL is a guess from the old route pattern); coverage, filing deadlines, appeal window, 14448 helpline and record-keeping merged 2026-12-11 into upi-payments/fraud-and-disputes; filing deadlines corrected to the RB-IOS 2026 text (90 days after a reply, 1 year and 30 days without a reply)"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/endowment-policies-and-return-reality.mdx",
+      "old_url_guess": "/arthanomy/articles/endowment-policies-and-return-reality/",
+      "new_slug": "ulip-endowment-returns-surrender-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); four lanes of return and the split-cover-from-saving method merged 2026-12-11 into life-insurance/ulip-endowment"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/money-back-policies-analysed.mdx",
+      "old_url_guess": "/arthanomy/articles/money-back-policies-analysed/",
+      "new_slug": "ulip-endowment-returns-surrender-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); money-back worked example merged 2026-12-11; guaranteed IRR 0% and bonus needed for 4% and 6% (Rs 2.49 lakh, Rs 4.45 lakh) recomputed and confirmed"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/term-insurance-as-the-foundation.mdx",
+      "old_url_guess": "/arthanomy/articles/term-insurance-as-the-foundation/",
+      "new_slug": "term-insurance-cover-sizing-india",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); 3% versus 5% real-return sensitivity example merged 2026-12-11 into life-insurance/cover-sizing; employer group cover no longer subtracted, matching the hub rule; term variants already covered by life-insurance-india-complete-guide"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/rider-mechanics-and-what-they-cover.mdx",
+      "old_url_guess": "/arthanomy/articles/rider-mechanics-and-what-they-cover/",
+      "new_slug": "life-insurance-india-complete-guide",
+      "status": "merged",
+      "note": "arthanomy explainer (URL is a guess from the old route pattern); additional versus accelerated riders, expected-value test and waiver of premium value (Rs 2.49 lakh on Rs 20,000 x 25 years at 7%) merged 2026-12-11 into the life insurance pillar"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/insurance/insurance-protection.mdx",
+      "old_url_guess": "/dhanpedia/articles/insurance-protection/",
+      "new_slug": "life-insurance-india-complete-guide",
+      "status": "merged",
+      "note": "DhanPedia article (URL from the articles/[id] route); term sizing, disability gap and rider parts merged 2026-12-11 into the life insurance pillar with IRDAI Saral Suraksha Bima; health, motor, home and travel parts already covered by the health fine-print and general insurance posts. Dropped errors: undiscounted 28 x income cover example and a Rs 1.5 to 3 lakh a year price for Rs 1 crore term cover"
     }
   ]
 }
