@@ -2,7 +2,7 @@
   "hub": "banking",
   "generated": "2026-12-11",
   "counts": {
-    "merged": 53,
+    "merged": 54,
     "migrated": 18,
     "pending": 0
   },
@@ -489,6 +489,13 @@
       "new_slug": "lrs-outward-remittances-forex-india",
       "status": "migrated",
       "note": "duplicate of oriz-site library item; target: upi-payments/international-money; TCS part belongs to the tax hub; rewritten 2026-12-11 with Rs 10 lakh threshold and FY 2026-27 TCS; tax filing side stays with the tax hub"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/underwriting-disclosure-and-claim-denial.mdx",
+      "old_url_guess": "/arthanomy/articles/underwriting-disclosure-and-claim-denial/",
+      "new_slug": "term-insurance-claim-rejection-reasons-india",
+      "status": "merged",
+      "note": "arthanomy explainer (old site chirag127.github.io/arthanomy, archived; URL is a guess from the old route pattern); merged 2026-12-11 into life-insurance/claims-and-disclosure: underwriting and adverse selection, section 45 materiality, fraud, silence and agent rules, three meanings of pre-existing condition, worked example, Consumer Protection Act 2019 mis-selling route with 2021 pecuniary limits; open moratorium length resolved as the 3-year section 45 bar"
     }
   ]
 }
