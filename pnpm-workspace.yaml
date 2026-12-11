@@ -19,6 +19,3 @@ minimumReleaseAgeExclude:
   - workerd@1.20261208.1
   - wrangler@4.173.0
   - fumadocs-core@16.20.4
-# @chirag127/ai-settings depends on @chirag127/oz-ai, which is not on npm yet: use the vendored tarball.
-overrides:
-  "@chirag127/oz-ai": "file:./vendor/chirag127-oz-ai-2.0.0.tgz"
