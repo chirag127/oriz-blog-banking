@@ -1,0 +1,23 @@
+---
+import { listingHref } from '@/lib/routes'
+import { withBase } from '@/lib/site'
+
+interface Props {
+  base: string
+  page: number
+  pages: number
+}
+const { base, page, pages } = Astro.props
+const numbers = Array.from({ length: pages }, (_, i) => i + 1)
+const link = 'rounded-md border px-3 py-1.5 hover:bg-muted'
+const href = (n: number) => withBase(listingHref(base, n))
+---
+{pages > 1 && (
+  <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2 text-sm">
+    {page > 1 && <a class={link} href={href(page - 1)} rel="prev">Previous</a>}
+    {numbers.map((n) => n === page
+      ? <span aria-current="page" class="rounded-md bg-primary px-3 py-1.5 text-primary-foreground">{n}</span>
+      : <a class={link} href={href(n)}>{n}</a>)}
+    {page < pages && <a class={link} href={href(page + 1)} rel="next">Next</a>}
+  </nav>
+)}

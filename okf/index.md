@@ -14,4 +14,4 @@ license: "MIT"
 
 - `content/<category>/<subcategory>/<slug>.mdx`: posts. Post URLs stay flat at `/blog/<slug>/` through the frontmatter `slug`.
 - `migration.json`: every old item that belongs to this hub, with `old_path`, `old_url_guess`, `new_slug` and `status` (`migrated`, `merged` or `pending`).
-- `app/`, `components/`, `lib/`, `scripts/`: the site. See [Architecture](architecture.md).
+- `src/`, `scripts/`: the Astro site. See [Architecture](architecture.md).

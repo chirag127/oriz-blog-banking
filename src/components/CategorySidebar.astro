@@ -1,0 +1,60 @@
+---
+import { postsIn } from '@/lib/posts';
+import { withBase } from '@/lib/site';
+import { CATEGORIES, categoryHref, subcategoryHref } from '@/lib/taxonomy';
+
+interface Props {
+  category?: string;
+  sub?: string;
+  toc?: readonly { id: string; title: string; depth: number }[];
+}
+const { category = '', sub = '', toc = [] } = Astro.props;
+const groups = CATEGORIES.map((c) => ({
+  ...c,
+  count: postsIn(c.slug).length,
+  subs: c.subcategories
+    .map((s) => ({ ...s, count: postsIn(c.slug, s.slug).length }))
+    .filter((s) => s.count > 0),
+}));
+---
+<button type="button" id="cat-drawer-open" class="mb-4 inline-flex items-center gap-2 rounded-lg border bg-card px-4 py-2 text-sm font-medium lg:hidden" aria-controls="cat-side" aria-expanded="false">Topics and contents</button>
+<div id="cat-backdrop" class="fixed inset-0 z-40 hidden bg-black/50 lg:hidden" aria-hidden="true"></div>
+<aside id="cat-side" aria-label="Banking topics" class="fixed inset-y-0 left-0 z-50 w-72 -translate-x-full overflow-y-auto border-r bg-background p-4 transition-transform lg:static lg:z-auto lg:w-64 lg:shrink-0 lg:translate-x-0 lg:self-start lg:rounded-xl lg:border lg:bg-card">
+  <div class="mb-3 flex items-center justify-between lg:hidden">
+    <span class="font-semibold">Menu</span>
+    <button type="button" id="cat-drawer-close" class="rounded-md border px-3 py-1 text-sm">Close</button>
+  </div>
+  {toc.length > 0 && (
+    <nav aria-label="On this page" class="mb-5">
+      <p class="mb-2 px-2 text-sm font-semibold text-muted-foreground">On this page</p>
+      <ul class="grid gap-1">
+        {toc.filter((t) => t.depth === 2).map((t) => (<li><a href={`#${t.id}`} class="block rounded-md px-2 py-1.5 text-sm hover:bg-muted">{t.title}</a></li>))}
+      </ul>
+    </nav>
+  )}
+  <nav aria-label="Topics">
+    <p class="mb-2 px-2 text-sm font-semibold text-muted-foreground"><a href={withBase('/')} class="hover:underline">All banking guides</a></p>
+    {groups.map((g) => (
+      <details class="group mb-1" open={g.slug === category}>
+        <summary class="cursor-pointer rounded-md px-2 py-1.5 text-sm font-medium hover:bg-muted">{g.title} <span class="text-xs font-normal text-muted-foreground">{g.count}</span></summary>
+        <ul class="mb-2 ml-2 grid gap-0.5 border-l pl-2">
+          <li><a href={withBase(categoryHref(g.slug))} aria-current={g.slug === category && !sub ? 'page' : undefined} class:list={['block rounded-md px-2 py-1 text-sm hover:bg-muted', g.slug === category && !sub && 'bg-primary text-primary-foreground hover:bg-primary']}>All of this topic</a></li>
+          {g.subs.map((s) => (
+            <li><a href={withBase(subcategoryHref(g.slug, s.slug))} aria-current={g.slug === category && s.slug === sub ? 'page' : undefined} class:list={['block rounded-md px-2 py-1 text-sm hover:bg-muted', g.slug === category && s.slug === sub && 'bg-primary text-primary-foreground hover:bg-primary']}>{s.title} <span class="text-xs opacity-70">{s.count}</span></a></li>
+          ))}
+        </ul>
+      </details>
+    ))}
+  </nav>
+</aside>
+<script is:inline>
+  (function () {
+    var side = document.getElementById('cat-side'), bd = document.getElementById('cat-backdrop'), o = document.getElementById('cat-drawer-open'), c = document.getElementById('cat-drawer-close')
+    if (!side || !o) return
+    function set(v) { side.classList.toggle('-translate-x-full', !v); bd.classList.toggle('hidden', !v); o.setAttribute('aria-expanded', String(v)) }
+    o.addEventListener('click', function () { set(true) })
+    c.addEventListener('click', function () { set(false) })
+    bd.addEventListener('click', function () { set(false) })
+    side.querySelectorAll('nav[aria-label="On this page"] a').forEach(function (a) { a.addEventListener('click', function () { set(false) }) })
+  })()
+</script>

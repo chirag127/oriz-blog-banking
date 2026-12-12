@@ -1,4 +1,4 @@
-/blog/banking/_next/static/*
+/blog/banking/_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
 /blog/banking/pagefind/*

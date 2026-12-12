@@ -1,0 +1,49 @@
+---
+import '@/styles/global.css'
+import Base from '@chirag127/oriz-shell/BaseLayout.astro'
+import Footer from '@chirag127/oriz-shell/Footer.astro'
+import Header from '@chirag127/oriz-shell/Header.astro'
+import CategorySidebar from '@/components/CategorySidebar.astro'
+import { SITE, SOURCE_HREF, withBase } from '@/lib/site'
+import { CATEGORIES, categoryHref } from '@/lib/taxonomy'
+
+interface Props {
+  title?: string
+  description?: string
+  noindex?: boolean
+  jsonLd?: Record<string, unknown>[]
+  breadcrumbs?: { label: string; href: string }[]
+  category?: string
+  sub?: string
+  toc?: { id: string; title: string; depth: number }[]
+}
+const {
+  title = `${SITE.name}: ${SITE.tagline}`,
+  description = SITE.description,
+  noindex = false,
+  jsonLd = [],
+  breadcrumbs = [],
+  category = '',
+  sub = '',
+  toc = [],
+} = Astro.props
+const nav = [
+  { label: 'Topics', href: withBase('/#topics') },
+  { label: 'Complete guides', href: withBase('/#pillars') },
+  { label: 'All Oriz blogs', href: 'https://oriz.in/blog/' },
+]
+const topic = (c: (typeof CATEGORIES)[number]) => ({ label: c.title, href: withBase(categoryHref(c.slug)) })
+const more = [
+  { label: 'All blogs', href: 'https://oriz.in/blog/' },
+  { label: 'Privacy', href: 'https://oriz.in/legal/privacy/' },
+  { label: 'Source code (MIT)', href: SOURCE_HREF },
+]
+---
+<Base title={title} description={description} siteName="Oriz Banking" siteUrl={SITE.url} jsonLd={jsonLd} breadcrumbs={breadcrumbs} noindex={noindex}>
+  <Header slot="header" name="Oriz Banking" homeHref={withBase('/')} section="Banking" nav={nav} />
+  <div class="flex w-full flex-col lg:flex-row lg:gap-8">
+    <CategorySidebar category={category} sub={sub} toc={toc} />
+    <article class="min-w-0 flex-1"><slot /></article>
+  </div>
+  <Footer slot="footer" name="Oriz Banking" blurb={SITE.description} sectionTitle="Topics" links={CATEGORIES.slice(0, 4).map(topic)} toolsTitle="More topics" tools={CATEGORIES.slice(4).map(topic)} more={more} credit="General information, not financial, tax or legal advice." />
+</Base>

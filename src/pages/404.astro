@@ -1,0 +1,12 @@
+---
+import BlogLayout from '@/layouts/BlogLayout.astro'
+import { withBase } from '@/lib/site'
+import { CATEGORIES, categoryHref } from '@/lib/taxonomy'
+---
+<BlogLayout title="Page not found | Oriz Banking" description="This page does not exist. Pick a banking, credit or insurance topic instead." noindex>
+  <h1 class="text-3xl font-bold tracking-tight">Page not found</h1>
+  <p class="mt-2 text-lg text-muted-foreground">This page does not exist. Try one of these topics instead:</p>
+  <ul class="mt-6 grid gap-2 sm:grid-cols-2">
+    {CATEGORIES.map((c) => <li><a class="font-medium hover:underline" href={withBase(categoryHref(c.slug))}>{c.title}</a></li>)}
+  </ul>
+</BlogLayout>

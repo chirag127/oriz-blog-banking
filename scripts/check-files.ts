@@ -11,7 +11,7 @@ export function countFiles(dir: string): number {
 }
 
 const args = process.argv.slice(2);
-const out = resolve(process.cwd(), args.find((arg) => !arg.startsWith('--')) ?? 'out');
+const out = resolve(process.cwd(), args.find((arg) => !arg.startsWith('--')) ?? 'dist');
 const limitArg = args.find((arg) => arg.startsWith('--limit='));
 const limit = limitArg ? Number(limitArg.slice('--limit='.length)) : 19_000;
 
@@ -21,7 +21,7 @@ if (!existsSync(out)) {
 }
 const total = countFiles(out);
 if (total > limit) {
-  console.error(`File count FAILED: ${total} files in out/, limit ${limit} (Workers cap 20,000).`);
+  console.error(`File count FAILED: ${total} files in dist/, limit ${limit} (Workers cap 20,000).`);
   process.exit(1);
 }
-console.log(`File count OK: ${total} files in out/ (limit ${limit}).`);
+console.log(`File count OK: ${total} files in dist/ (limit ${limit}).`);

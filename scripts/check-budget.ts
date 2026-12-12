@@ -7,7 +7,7 @@
 // - URLs under /blog/banking/ (basePath, see next.config.mjs) map to files under out/.
 // - <script nomodule> is skipped: modern browsers never load it.
 // - Inline <script> bodies count too, except JSON (application/ld+json, JSON data) and the Next.js RSC
-//   payload (self.__next_f.push(...)). round18 listed the RSC payload separately, so it is printed as info
+//   payload (self.__astro_f.push(...)). round18 listed the RSC payload separately, so it is printed as info
 //   and not counted.
 // - Each file is gzipped at level 9. Dynamic import() chunks (recharts, mermaid, the search dialog) load only when needed
 //   so they are not counted.
@@ -19,7 +19,7 @@ import { gzipSync } from 'node:zlib';
 
 const BUDGET_BYTES = 300 * 1024;
 const PREFIXES: readonly string[] = ['/blog/banking/'];
-const out = resolve(process.cwd(), process.argv[2] ?? 'out');
+const out = resolve(process.cwd(), process.argv[2] ?? 'dist');
 
 if (!existsSync(out)) {
   console.error(`Missing ${out}. Run pnpm build first.`);
@@ -80,7 +80,7 @@ function fileGzip(file: string): number {
 const SCRIPT_TAG = /<script\b[^>]*>/gi;
 const LINK_TAG = /<link\b[^>]*>/gi;
 const INLINE_SCRIPT = /<script\b([^>]*)>([\s\S]*?)<\/script>/gi;
-const RSC_PAYLOAD = /^\s*\(?\s*self\.__next_f\s*=|^\s*self\.__next_f\.push\(/;
+const RSC_PAYLOAD = /^\s*\(?\s*self\.__astro_f\s*=|^\s*self\.__astro_f\.push\(/;
 
 function isJsonScript(attrs: string, body: string): boolean {
   const type = attr(`<script ${attrs}>`, 'type')?.toLowerCase() ?? '';
