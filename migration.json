@@ -2,7 +2,7 @@
   "hub": "banking",
   "generated": "2026-12-11",
   "counts": {
-    "merged": 86,
+    "merged": 89,
     "migrated": 22,
     "pending": 0
   },
@@ -748,6 +748,27 @@
       "new_slug": "upi-autopay-mandates-payment-disputes-india",
       "status": "merged",
       "note": "blog-oriz-in draft (never deployed; https://chirag127.github.io/blog-oriz-in/post/<id>/ returned 404 on 2026-12-11); Google Pay, Paytm and CashKaro reward rules and the realised-saving formula merged"
+    },
+    {
+      "old_path": "oriz-finance-compare/data/banks/comparison.md",
+      "old_url_guess": null,
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged",
+      "note": "source repo chirag127/oriz-finance-compare (backup bundle oriz-archive/2026-12-11/oriz-finance-compare.bundle); 2023 per-bank savings, FD, ATM, cheque, SMS and UPI tables replaced by dated savings-rate, one-year FD and SBI BSBDA tables rechecked on each bank's own page on 2026-12-11; unverifiable figures (ATM, SMS, UPI, branch counts, small finance banks, Jupiter, Fi) dropped"
+    },
+    {
+      "old_path": "oriz-finance-compare/data/banks/zero-balance-accounts.md",
+      "old_url_guess": null,
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged",
+      "note": "source repo chirag127/oriz-finance-compare; earlier draft of comparison.md; same treatment, only bank-page-verified numbers kept"
+    },
+    {
+      "old_path": "oriz-finance-compare/data/banks/notes.md",
+      "old_url_guess": null,
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged",
+      "note": "source repo chirag127/oriz-finance-compare; duplicate of comparison.md tables; bank stock-price CSV, raw.json chat dump and top-private-banks criteria list held no rate or fee numbers and were not republished"
     }
   ]
 }

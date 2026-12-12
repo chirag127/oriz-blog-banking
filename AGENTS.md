@@ -2,6 +2,16 @@
 
 The banking, credit and insurance blog hub at `oriz.in/blog/banking/`. Read `okf/index.md` first.
 
+## Location
+
+- Repository `chirag127/oriz-blog-banking`, checked out as the submodule `hubs/oriz-blog-banking` of the
+  blog umbrella `chirag127/oriz-guides`. The umbrella is itself the `guides/` submodule of the top
+  umbrella `chirag127/oriz-root` (home site, with `apps/` = oriz-apps and `kit/` = oriz-kit).
+- Shared blog assets (the `/blog/` index, `/blog/rss.xml`, redirects, cross-hub checks, taxonomy and blog
+  rules, new-hub template) live in the umbrella, not here. Commit and push here before the umbrella bumps
+  this pointer.
+- The hub is self-contained: no `../` paths. Kit packages come from the tarballs in `vendor/`.
+
 ## Stack
 
 - Astro 7 static site, `output: static`, `base: /blog/banking`, `trailingSlash: always`. Build with npm: `npm install --legacy-peer-deps && npm run build` (output in `dist/`).
