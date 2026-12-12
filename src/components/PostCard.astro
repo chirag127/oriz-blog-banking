@@ -1,4 +1,6 @@
 ---
+import { Badge } from '@chirag127/oriz-shell/ui/badge'
+import { Card, CardDescription, CardFooter, CardHeader, CardTitle } from '@chirag127/oriz-shell/ui/card'
 import { formatDate } from '@/lib/format'
 import type { Post } from '@/lib/posts'
 import { withBase } from '@/lib/site'
@@ -10,13 +12,18 @@ interface Props {
 const { post } = Astro.props
 const fm = post.frontmatter
 const sub = findSubcategory(fm.category, fm.subcategory)
+const where = `${findCategory(fm.category)?.title}${sub ? ` / ${sub.title}` : ''}`
 ---
-<a href={withBase(postHref(fm.slug))} class="block h-full rounded-lg border bg-card p-4 hover:bg-muted">
-  <p class="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
-    {fm.type === 'pillar' && <span class="rounded bg-primary px-1.5 py-0.5 text-xs font-medium text-primary-foreground">Complete guide</span>}
-    <span>{findCategory(fm.category)?.title}{sub ? ` / ${sub.title}` : ''}</span>
-  </p>
-  <h3 class="mt-1 text-lg font-semibold leading-snug">{fm.title}</h3>
-  <p class="mt-1 line-clamp-3 text-sm text-muted-foreground">{fm.description}</p>
-  <p class="mt-2 text-xs text-muted-foreground">Updated <time datetime={fm.updated}>{formatDate(fm.updated)}</time> · {post.readingMinutes} min read</p>
+<a href={withBase(postHref(fm.slug))} class="block h-full rounded-xl outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+  <Card size="sm" className="h-full transition-colors hover:bg-muted">
+    <CardHeader>
+      <div class="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
+        {fm.type === 'pillar' && <Badge>Complete guide</Badge>}
+        <span>{where}</span>
+      </div>
+      <CardTitle className="text-lg leading-snug"><h3>{fm.title}</h3></CardTitle>
+      <CardDescription className="line-clamp-3">{fm.description}</CardDescription>
+    </CardHeader>
+    <CardFooter className="mt-auto text-xs text-muted-foreground">Updated <time datetime={fm.updated}>{formatDate(fm.updated)}</time> · {post.readingMinutes} min read</CardFooter>
+  </Card>
 </a>

@@ -1,4 +1,5 @@
 ---
+import { Card, CardDescription, CardHeader, CardTitle } from '@chirag127/oriz-shell/ui/card'
 import PostCard from '@/components/PostCard.astro'
 import BlogLayout from '@/layouts/BlogLayout.astro'
 import { webSiteJsonLd } from '@/lib/jsonld'
@@ -22,10 +23,14 @@ const grid = 'grid gap-4 [grid-template-columns:repeat(auto-fit,minmax(min(100%,
       const count = postsIn(c.slug).length
       return (
         <li>
-          <a href={withBase(categoryHref(c.slug))} class="block h-full rounded-lg border bg-card p-4 hover:bg-muted">
-            <p class="text-sm text-muted-foreground">{count === 1 ? '1 guide' : `${count} guides`}</p>
-            <h3 class="mt-1 text-lg font-semibold">{c.title}</h3>
-            <p class="mt-1 text-sm text-muted-foreground">{c.description}</p>
+          <a href={withBase(categoryHref(c.slug))} class="block h-full rounded-xl outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+            <Card size="sm" className="h-full transition-colors hover:bg-muted">
+              <CardHeader>
+                <p class="text-sm text-muted-foreground">{count === 1 ? '1 guide' : `${count} guides`}</p>
+                <CardTitle className="text-lg"><h3>{c.title}</h3></CardTitle>
+                <CardDescription>{c.description}</CardDescription>
+              </CardHeader>
+            </Card>
           </a>
         </li>
       )

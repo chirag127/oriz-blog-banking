@@ -1,4 +1,6 @@
 ---
+import { badgeVariants, cn } from '@chirag127/oriz-shell'
+import { Card, CardContent, CardHeader, CardTitle } from '@chirag127/oriz-shell/ui/card'
 import PostCard from '@/components/PostCard.astro'
 import Pagination from '@/components/Pagination.astro'
 import BlogLayout from '@/layouts/BlogLayout.astro'
@@ -96,9 +98,11 @@ const pageTitle = route.kind === 'post' ? `${title} | Oriz Banking` : `${title} 
           <span>{post.readingMinutes} min read</span>
         </p>
       </header>
-      <section aria-labelledby="tldr" class="mt-6 rounded-lg border bg-muted/40 p-4">
-        <h2 id="tldr" class="text-sm font-semibold uppercase tracking-wide text-muted-foreground">TL;DR</h2>
-        <p class="mt-2 leading-relaxed">{post.frontmatter.tldr}</p>
+      <section aria-labelledby="tldr" class="mt-6">
+        <Card size="sm" className="bg-muted/40">
+          <CardHeader><CardTitle id="tldr" className="text-sm font-semibold uppercase tracking-wide text-muted-foreground"><h2>TL;DR</h2></CardTitle></CardHeader>
+          <CardContent><p class="leading-relaxed">{post.frontmatter.tldr}</p></CardContent>
+        </Card>
       </section>
       {pillar && (
         <p class="mt-6 text-sm" data-pagefind-ignore="">Part of the complete guide: <a class="font-medium underline underline-offset-4" href={withBase(postHref(pillar.frontmatter.slug))}>{pillar.frontmatter.title}</a></p>
@@ -130,17 +134,23 @@ const pageTitle = route.kind === 'post' ? `${title} | Oriz Banking` : `${title} 
       {route.kind === 'category' && (
         <ul class="mt-6 flex flex-wrap gap-2" aria-label="Subtopics">
           {route.category.subcategories.map((s) => (
-            <li><a href={withBase(subcategoryHref(category, s.slug))} class="inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-sm hover:bg-muted">{s.title}<span class="text-xs text-muted-foreground">{postsIn(category, s.slug).length}</span></a></li>
+            <li>
+              <a href={withBase(subcategoryHref(category, s.slug))} class={cn(badgeVariants({ variant: 'outline' }), 'h-7 gap-1.5 px-3 text-sm hover:bg-muted')}>
+                {s.title}<span class="text-xs text-muted-foreground">{postsIn(category, s.slug).length}</span>
+              </a>
+            </li>
           ))}
         </ul>
       )}
       {slice.items.length > 0 ? (
         <ul class={`mt-6 ${grid}`}>{slice.items.map((p) => <li><PostCard post={p} /></li>)}</ul>
       ) : (
-        <div class="mt-6 rounded-lg border border-dashed p-6 text-muted-foreground">
-          <p class="font-medium text-foreground">Guides for this topic are being written.</p>
-          <p class="mt-1">Meanwhile, see the other guides in <a class="underline" href={withBase(categoryHref(category))}>{findCategory(category)?.title.toLowerCase()}</a>.</p>
-        </div>
+        <Card className="mt-6 border-dashed shadow-none">
+          <CardContent className="text-muted-foreground">
+            <p class="font-medium text-foreground">Guides for this topic are being written.</p>
+            <p>Meanwhile, see the other guides in <a class="underline" href={withBase(categoryHref(category))}>{findCategory(category)?.title.toLowerCase()}</a>.</p>
+          </CardContent>
+        </Card>
       )}
       <Pagination base={base} page={slice.page} pages={slice.pages} />
     </>
